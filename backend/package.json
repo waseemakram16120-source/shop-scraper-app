@@ -1,0 +1,1 @@
+{"description":"Shop Scraper backend — Shopify /products.json proxy with Bearer auth, CORS allow-list, cache and rate limit. No npm dependencies.","engines":{"node":">=20.0.0"},"main":"server.js","name":"shop-scraper-backend","scripts":{"start":"node server.js"},"type":"module","version":"1.0.0"}
